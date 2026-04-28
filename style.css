@@ -6,6 +6,7 @@ body {
     radial-gradient(circle at top left, #21073a, transparent 60%),
     radial-gradient(circle at bottom right, #18042c, transparent 60%),
     linear-gradient(180deg, #7b5eb1, #754dc0);
+    min-width: 600px;
 }
 
 nav {
@@ -44,6 +45,7 @@ nav a:hover {
 #container {
     display: block;
     width: 60%;
+    min-width: 800px;
     color: aliceblue;
     margin: auto;
 }
@@ -69,14 +71,11 @@ nav a:hover {
 
 }
 
-
+.bold { font-weight: 600; }
 i { color: #ffb6c1; }
 li { list-style: none; padding-bottom: 10px;}
 a { text-decoration: none; color: aliceblue;}
-a:hover {
-    color: #9258cc;
-    cursor: pointer;
-}
+a:hover { color: #9258cc; cursor: pointer; }
 
 .flex { display: flex; }
 
