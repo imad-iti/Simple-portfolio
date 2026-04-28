@@ -50,6 +50,10 @@ nav a:hover {
     margin: auto;
 }
 
+section {
+    margin: 70px 0;
+}
+
 #profile-img {
     display: block;
     width: 300px;
@@ -75,7 +79,7 @@ nav a:hover {
 i { color: #ffb6c1; }
 li { list-style: none; padding-bottom: 10px;}
 a { text-decoration: none; color: aliceblue;}
-a:hover { color: #9258cc; cursor: pointer; }
+a:hover { cursor: pointer; }
 
 .flex { display: flex; }
 
@@ -98,3 +102,13 @@ a:hover { color: #9258cc; cursor: pointer; }
 }
 
 .padding-btm { height: 100px; }
+
+.normal-card:hover {
+    background-color: #ffffff00;
+    color: #ffb6c18d;
+}
+
+.link-card:hover { 
+    background-color: #430a79;
+    color: #fda2b0;
+}
